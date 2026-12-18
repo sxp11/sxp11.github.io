@@ -1,0 +1,108 @@
+/* Static adaptation of Yaoyao Liu's Minimal Light theme (CC0).
+   https://github.com/yaoyao-liu/minimal-light */
+:root {
+  --heading: #043361;
+  --link: #076da2;
+  --text: #4c5055;
+  --strong: #222;
+  --badge: #002d72;
+}
+* { box-sizing:border-box }
+body {
+  background:#fff;
+  padding:0;
+  font:17px/1.5 Cambria, Georgia, serif;
+  color:var(--text);
+  margin:0;
+}
+h1,h2,h3,p,ol,pre { margin:0 }
+h1,h2,h3 { color:var(--heading); line-height:1.18; font-weight:500 }
+h1 { font-size:28px; margin:18px 0 16px }
+h1 span { display:block; font:normal 19px/1.3 KaiTi,STKaiti,serif; letter-spacing:.16em; margin-top:7px }
+h2 { font-size:157%; margin:2px 0 14px }
+strong { color:var(--strong) }
+a { color:var(--link); text-decoration:none }
+a:hover { color:#004a77; text-decoration:underline; text-underline-offset:3px }
+a:focus-visible,button:focus-visible { outline:2px solid var(--link); outline-offset:4px }
+.wrapper {
+  width:min(960px, calc(100% - 64px));
+  margin:0 auto;
+  padding:58px 0 35px;
+  display:grid;
+  grid-template-columns:232px minmax(0,650px);
+  justify-content:space-between;
+  gap:0 38px;
+}
+header {
+  position:sticky;
+  top:58px;
+  align-self:start;
+  text-align:center;
+  -webkit-font-smoothing:subpixel-antialiased;
+}
+.avatar {
+  width:106px;
+  height:106px;
+  margin:5px auto 0;
+  border-radius:50%;
+  background:#edf4fa;
+  color:var(--heading);
+  font:normal 44px/106px Georgia,serif;
+  letter-spacing:-.05em;
+  text-indent:-.05em;
+}
+.position { font-size:1.15em }
+.email { font:14px Consolas,monospace; color:#4c5055 }
+.symbols { position:absolute; width:0; height:0 }
+.social-icons { display:flex; justify-content:center; gap:24px; margin-top:20px }
+.social-icons a { display:inline-flex; gap:5px; align-items:center; color:var(--heading) }
+.social-icons svg { width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linejoin:round; stroke-linecap:round }
+main, .pub-info { min-width:0 }
+section+section { margin-top:32px }
+#about p+p { margin-top:12px }
+.bibliography { list-style:none; padding:0 }
+.bibliography li+li { margin-top:28px }
+.pub-row { display:grid; grid-template-columns:26% minmax(0,1fr); align-items:center; gap:24px; font-size:16px; line-height:1.36 }
+.abbr { position:relative; padding-top:15px }
+.teaser { display:block; width:100%; height:auto; border-radius:5px; box-shadow:0 2px 7px #142b4a26 }
+.badge { position:absolute; left:0; top:-6px; padding:4px 12px; color:white; background:var(--badge); border-radius:2px; box-shadow:0 2px 5px #0002; font:bold 12px/1.1 Cambria,Georgia,serif }
+.title { font-size:18px; line-height:1.23; font-weight:bold; text-wrap:balance }
+.author,.periodical { margin-top:4px }
+.author strong { text-decoration:underline; text-underline-offset:2px; font-weight:500 }
+.periodical { color:#343b41; text-wrap:balance }
+.notes { color:#9b3e22; font-size:15px }
+.summary { margin-top:6px; font-size:15.5px; color:#515b60 }
+.links { display:flex; flex-wrap:wrap; gap:7px; margin-top:11px }
+button,.links a { background:white; color:#273848; border:1px solid #536376; border-radius:3px; font:14px/1.4 Cambria,Georgia,serif; padding:1px 9px; cursor:pointer }
+button:hover,.links a:hover { background:var(--heading); border-color:var(--heading); color:white; text-decoration:none }
+.citation { margin-top:16px; padding:14px; border:1px solid #e5e5e5; background:#f8f8f8; border-radius:5px }
+.copy { float:right }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; font:13px/1.5 Consolas,monospace; color:#333 }
+.entry { display:grid; grid-template-columns:1fr auto; gap:2px 12px; align-items:baseline }
+.entry+.entry { margin-top:14px }
+.entry h3 { color:var(--strong); font-size:17px; font-weight:bold }
+.date { font-size:15px; color:#5e6770 }
+.entry p { grid-column:1/-1; font-size:16px }
+@media(max-width:940px) {
+  .wrapper { width:min(650px,90%); display:block; padding-top:30px }
+  header { position:static; margin-bottom:32px }
+  .avatar { width:84px; height:84px; font-size:34px; line-height:84px }
+  h1 { margin:12px 0 8px }
+  h1 span { display:inline; font-size:18px; letter-spacing:0; white-space:nowrap }
+  .social-icons { margin-top:12px }
+}
+@media(max-width:570px) {
+  body { font-size:16.5px }
+  .pub-row { display:flex; flex-direction:column; gap:15px; align-items:stretch }
+  .abbr { width:62%; max-width:220px; margin:9px auto 0 }
+  .entry { display:block }
+  .date { display:block; margin:3px 0 }
+  .links a,button { padding:4px 10px }
+  .bibliography li+li { margin-top:34px }
+}
+@media print {
+  .wrapper { display:block; width:auto; padding:0 }
+  header { position:static; margin-bottom:18px }
+  .avatar,.links,.citation { display:none }
+  .pub-row,.entry { break-inside:avoid }
+}
