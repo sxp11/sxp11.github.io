@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="192" viewBox="0 0 330 192" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#245651">
+<rect width="330" height="192" fill="#f5f6f1"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#1d7269"/></marker></defs>
+<g transform="translate(17,79)">
+ <rect width="80" height="56" rx="5" fill="#fff" stroke="#86aaa6"/>
+ <text x="40" y="21" text-anchor="middle">Segment 1</text>
+ <rect x="9" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="20" y="30" width="8" height="15" rx="1.5" fill="#c38437"/><rect x="31" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="42" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="53" y="30" width="8" height="15" rx="1.5" fill="#217971"/><rect x="64" y="30" width="8" height="15" rx="1.5" fill="#217971"/></g>
+<g transform="translate(125,79)">
+ <rect width="80" height="56" rx="5" fill="#fff" stroke="#86aaa6"/>
+ <text x="40" y="21" text-anchor="middle">Segment 2</text>
+ <rect x="9" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="20" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="31" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="42" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="53" y="30" width="8" height="15" rx="1.5" fill="#217971"/><rect x="64" y="30" width="8" height="15" rx="1.5" fill="#217971"/></g>
+<g transform="translate(233,79)">
+ <rect width="80" height="56" rx="5" fill="#fff" stroke="#86aaa6"/>
+ <text x="40" y="21" text-anchor="middle">Segment 3</text>
+ <rect x="9" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="20" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="31" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="42" y="30" width="8" height="15" rx="1.5" fill="#aecfcb"/><rect x="53" y="30" width="8" height="15" rx="1.5" fill="#217971"/><rect x="64" y="30" width="8" height="15" rx="1.5" fill="#217971"/></g>
+
+<path d="M98 108H123M206 108H231" fill="none" stroke="#1d7269" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M57 79V65Q57 51 71 51H259Q273 51 273 65V77" fill="none" stroke="#b8782f" stroke-width="1.9" stroke-dasharray="5 3"/>
+<path d="M268 72H278L273 79Z" fill="#b8782f"/>
+<text x="165" y="38" text-anchor="middle" fill="#94601f">Forward-only retrieval</text>
+<text x="165" y="165" text-anchor="middle">Carried KV states</text></svg>
