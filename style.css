@@ -41,15 +41,14 @@ header {
   -webkit-font-smoothing:subpixel-antialiased;
 }
 .avatar {
-  width:106px;
-  height:106px;
+  display:block;
+  width:138px;
+  height:138px;
   margin:5px auto 0;
   border-radius:50%;
   background:#edf4fa;
-  color:var(--heading);
-  font:normal 44px/106px Georgia,serif;
-  letter-spacing:-.05em;
-  text-indent:-.05em;
+  object-fit:cover;
+  box-shadow:0 0 0 1px #e6ebf1;
 }
 .position { font-size:1.15em }
 .email { font:14px Consolas,monospace; color:#4c5055 }
@@ -86,7 +85,7 @@ pre { white-space:pre-wrap; overflow-wrap:anywhere; font:13px/1.5 Consolas,monos
 @media(max-width:940px) {
   .wrapper { width:min(650px,90%); display:block; padding-top:30px }
   header { position:static; margin-bottom:32px }
-  .avatar { width:84px; height:84px; font-size:34px; line-height:84px }
+  .avatar { width:108px; height:108px }
   h1 { margin:12px 0 8px }
   h1 span { display:inline; font-size:18px; letter-spacing:0; white-space:nowrap }
   .social-icons { margin-top:12px }
